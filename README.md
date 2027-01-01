@@ -16,3 +16,7 @@ Ensures proper formatting of the output, including handling zeros and significan
 # Scalability:
 Can easily be extended to handle even larger numbers by adding new place value terms.
 Dynamically calculates the required array size to accommodate the input length.
+
+## Licence
+
+© 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).
